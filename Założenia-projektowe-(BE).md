@@ -6,6 +6,7 @@ Jak ma wyglądać struktura projektu, szkielet aplikacji itp.
 * Testy jednostkowe (TDD)
 * Dane poziomów, misji, konfigurację przechowujemy w powszechnie znanych formatach
 * fabuła/misje napisane w języku Python
+* dokumentacja (?) przynajmniej dla funkcji używanych przez Pythona
 
 ### Przyjęte uproszczenia
 * aplikacja jednowątkowa (przynajmniej na początku)
