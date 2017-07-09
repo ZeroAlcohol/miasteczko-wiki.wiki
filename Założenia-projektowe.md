@@ -1,1 +1,0 @@
-Założenia projektowe
