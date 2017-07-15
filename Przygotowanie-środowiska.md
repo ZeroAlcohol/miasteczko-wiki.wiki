@@ -1,4 +1,4 @@
-### Windows MS Visual Studio 2015 (64bit)
+### Windows - MS Visual Studio 2015 (64bit)
 1. Pobierz i zainstaluj Visual Studio 2015
 2. Upewnij się, że masz zainstalowaną obsługę C++.
 3. Pobierz sfml [https://www.sfml-dev.org/files/SFML-2.4.2-windows-vc14-64-bit.zip](https://www.sfml-dev.org/files/SFML-2.4.2-windows-vc14-64-bit.zip) i wypakuj do dowolnego folderu.
