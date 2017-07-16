@@ -1,6 +1,8 @@
 Spis treści:
 * [Jak zacząć (Windows)](Przygotowanie-środowiska)
-* [Baza wiedzy](Baza-wiedzy)
+* [Baza wiedzy](Baza-wiedzy) 
+* [Commitowanie](Commitowanie)
+* [Styl kodu](Styl-kodu)
 
 * [Stos technologiczny (wykorzystane technologie)](Stos-technologiczny)
 
