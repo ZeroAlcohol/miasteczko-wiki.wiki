@@ -32,3 +32,9 @@ Biblioteki te znajdziesz w lokalizacja_sfml\SFML-2.4.2\bin.
 Wszystkie pliki z końcówką -d-2.dll skopiuj do folderu, powstałego z kompilacji w trybie debug (domyślnie C:\Users\Nazwa_użytkownika\Documents\Visual Studio 2015\Projects\Nazwa_projektu\x64\Debug)   
 Analogicznie dla konfiguracji Release, tyle że kopiujemy biblioteki bez końcówki -d-2.
 13. Spróbuj uruchomić skompilowane pliki .exe, możliwe, że wyświetli się komunikat o brakującej bibliotece, w takim przypadku należy ją dodać
+
+### Znane problemy
+
+1. Gdy uruchamiam plik wynikowy .exe wszystko działa poprawnie, ale gdy korzystam z debugera aplikacja zawiesza się.     
+   
+   Możliwym powodem jest niepoprawne ustawienie pola "Working Directory" w ustawieniach projektu i aplikacja nie może załadować potrzebnych plików (np. jakaś tekstura). Przejdź do konfiguracji projektu, w Configuration Properties znajdź zakładkę Debugging i edytuj pole "Working Directory", podana ścieżka powinna być taka sama jak lokalizacja pliku .exe. U Mnie jest to $(ProjectDir)..\x64\Debug.
