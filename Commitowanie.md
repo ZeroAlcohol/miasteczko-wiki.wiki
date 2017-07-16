@@ -10,7 +10,7 @@ git pull -r - pobierz najnowszą wersję repozytorium, jeśli pojawią się konf
 git push - wyślij swoje zmiany do repozytorium zdalnego  
 git stash apply - jeśli wcześniej użyłeś git stash, przywraca odłożone wcześniej zmiany  
 
-### commmit message
+### Commmit message
 * język angielski
 * tryb rozkazujący
 * pierwsza linijka najlepiej do 50 znaków, z dużej litery, bez kropki, poprzedzona numerem taska jeśli istnieje
