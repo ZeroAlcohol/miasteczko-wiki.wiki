@@ -1,17 +1,20 @@
 Baza wiedzy
 
 ### C++
-* [Modern C++](http://cppdepend.com/blog/?p=171) - krótki artykuł  
-* [attributes](https://arne-mertz.de/2016/12/modern-c-features-attributes/) - artykuł wyjaśniający czym są atrybuty
+* [Modern C++](http://cppdepend.com/blog/?p=171) - krótki artykuł [ENG]
+* [attributes](https://arne-mertz.de/2016/12/modern-c-features-attributes/) - artykuł wyjaśniający czym są atrybuty [ENG]
 
 ### SFML
-* [Poradnik ze strony SFML](https://www.sfml-dev.org/tutorials/2.4/)
+* [Poradnik ze strony SFML](https://www.sfml-dev.org/tutorials/2.4/) [ENG]
 
 ### Python
-* [pluralsight](https://www.pluralsight.com/courses/python-fundamentals) - videotutorial
+* [pluralsight](https://www.pluralsight.com/courses/python-fundamentals) - videotutorial [ENG]
 
 ### Gamedev
-* [warsztat.gd](https://warsztat.gd/wiki/Strona%20g%C5%82%C3%B3wna) - baza artykułów z tematyki gamedev
+* [warsztat.gd](https://warsztat.gd/wiki/Strona%20g%C5%82%C3%B3wna) - baza artykułów z tematyki gamedev [PL]
 
 ### Testy
-* [philsquared/Catch](https://github.com/philsquared/Catch/blob/master/docs/tutorial.md) - krótki tutorial o Catch
+* [philsquared/Catch](https://github.com/philsquared/Catch/blob/master/docs/tutorial.md) - krótki tutorial o Catch [ENG]
+
+### CMake
+* [Toeb - Modern CMake](https://github.com/toeb/moderncmake) - pdf + examples [ENG]
