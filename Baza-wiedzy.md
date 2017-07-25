@@ -18,3 +18,4 @@ Baza wiedzy
 
 ### CMake
 * [Toeb - Modern CMake](https://github.com/toeb/moderncmake) - pdf + examples [ENG]
+* [A CMake tutorial for Visual Cplusplus developers](https://www.codeproject.com/Articles/1181455/A-CMake-tutorial-for-Visual-Cplusplus-developers) [ENG]
