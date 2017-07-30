@@ -20,3 +20,6 @@ Baza wiedzy
 * [Toeb - Modern CMake](https://github.com/toeb/moderncmake) - pdf + examples [ENG]
 * [A CMake tutorial for Visual Cplusplus developers](https://www.codeproject.com/Articles/1181455/A-CMake-tutorial-for-Visual-Cplusplus-developers) [ENG]
 * [Common antipatterns](http://voices.canonical.com/jussi.pakkanen/2013/03/26/a-list-of-common-cmake-antipatterns/) [ENG]
+* [wiki](https://cmake.org/Wiki/CMake) [ENG]
+* [cmake.org](https://cmake.org/cmake-tutorial/) [ENG]
+* [Foonathan - CMake dependency handling](http://foonathan.net/blog/2016/07/07/cmake-dependency-handling.html) - CMake + Git [ENG]
