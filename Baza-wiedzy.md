@@ -6,6 +6,7 @@ Baza wiedzy
 * [difference between struct and class](http://www.fluentcpp.com/2017/06/13/the-real-difference-between-struct-class/) [ENG]
 * [core guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) zbiór reguł i porad [ENG]
 * [compiler support](http://en.cppreference.com/w/cpp/compiler_support) [ENG]
+* [features of C++17](https://tech.io/playgrounds/2205/7-features-of-c17-that-will-simplify-your-code/introduction) [ENG]
 
 ### SFML
 * [Poradnik ze strony SFML](https://www.sfml-dev.org/tutorials/2.4/) [ENG]
