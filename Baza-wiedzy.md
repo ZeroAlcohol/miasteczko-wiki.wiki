@@ -25,3 +25,6 @@
 * [wiki](https://cmake.org/Wiki/CMake) [ENG]
 * [cmake.org](https://cmake.org/cmake-tutorial/) [ENG]
 * [Foonathan - CMake dependency handling](http://foonathan.net/blog/2016/07/07/cmake-dependency-handling.html) - CMake + Git [ENG]
+
+### GLSL
+* [lighthouse3d tutorial](http://www.lighthouse3d.com/tutorials/glsl-tutorial/) [ENG]
