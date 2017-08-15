@@ -1,5 +1,3 @@
-Baza wiedzy
-
 ### C++
 * [Modern C++](http://cppdepend.com/blog/?p=171) - krótki artykuł [ENG]
 * [attributes](https://arne-mertz.de/2016/12/modern-c-features-attributes/) - artykuł wyjaśniający czym są atrybuty [ENG]
