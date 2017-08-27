@@ -8,4 +8,3 @@ Spis treści:
 
 * [Założenia projektowe BE](Zalożenia-projektowe-(BE))
 * [Założenia projektowe FE](Zalożenia-projektowe-(FE))
-* [Zadania](Zadania)
