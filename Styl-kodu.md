@@ -6,7 +6,7 @@
 * nazwy funkcji - camelCase
 * nazwy klas i innych własnych typów - PascalCase
 * I - przed interfejsem
-* nazwy plików - według przykładu: game-loader.class.hpp, app-state.enum.hpp, igame-object.interface.hpp
+* nazwy plików - według przykładu: GameLoader.hpp, AppState.enum.hpp, IGameObject.hpp
 
 ### Formatowanie
 * bloki kodu umieszczamy w klamrach, nawet gdy jest to tylko jedna linijka, jak w przykładzie poniżej:  
