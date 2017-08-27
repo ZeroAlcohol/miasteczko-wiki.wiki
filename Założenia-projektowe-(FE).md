@@ -11,4 +11,4 @@ Z tego co zrozumiałem, tworzymy parodię/klona GTA2 z miasteczkiem AGH jako lok
 * łatwa do przeniesienia na tablety, smartfony
 
 ### gameplay 
-* sterujemy studentem wykonującym różne zadania na terenie miasteczka np. zbierz x butelek po piwie, zdobądź wódę na imprezę. 
+* sterujemy studentem wykonującym różne zadania na terenie miasteczka np. zbierz x butelek po piwie, zdobądź alkohol na imprezę. 
