@@ -8,6 +8,8 @@
 
 ### Biblioteki
 * SFML
+* Catch
+* Easylogging++
 
 ### Programy/narzędzia
 * Visual Studio 2017
