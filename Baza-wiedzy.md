@@ -5,6 +5,7 @@
 * [core guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) zbiór reguł i porad [EN]
 * [compiler support](http://en.cppreference.com/w/cpp/compiler_support) [EN]
 * [features of C++17](https://tech.io/playgrounds/2205/7-features-of-c17-that-will-simplify-your-code/introduction) [EN]
+* [C++17 in details: Standard Library Utilities](http://www.bfilipek.com/2017/09/cpp17-details-utils.html?utm_content=buffer19b83&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer) [EN]
 
 ### SFML
 * [Poradnik ze strony SFML](https://www.sfml-dev.org/tutorials/2.4/) [EN]
